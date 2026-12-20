@@ -342,13 +342,18 @@ Nota: O nome da pasta "Google Maps" no SD é apenas um label - podes renomear pa
 
 Método 3: Gerar Tiles Personalizados
 Script Python MapDL:
-# Baixa script
-wget https://gist.githubusercontent.com/droberin/b333a216d860361e329e74f59f4af4ba/raw/MapDL.py
+# Baixa o script
+git clone https://gist.github.com/droberin/b333a216d860361e329e74f59f4af4ba.git mapas
+cd mapas
+pip install -r requirements.txt
 
-# Edita coordenadas Portugal # lat: 37 a 42
-# lon: -9.5 a -6
-# zoom: 8-14 python3 MapDL.py
-# Copia output para /maps/portugal/
+# Chave gratuita em thunderforest.com
+export API_KEY=A_TUA_CHAVE
+
+# Em config.yaml, ativa a zona Portugal (tira os #) e apaga a zona Europe, que é enorme
+python3 main.py
+
+# Copia o resultado para a pasta map na raiz do cartão SD
 
 MOBAC (Mobile Atlas Creator): - Download: https://mobac.sourceforge.io - Seleciona região: Portugal - Zoom levels: 8-14 - Output format: OSM Tile format -Exporta e copia para SD
 Usar Mapas no T-Deck
@@ -462,7 +467,6 @@ Facebook Meshtastic Portugal: Grupo ativo com suporte
 MUI Maps GitHub: https://github.com/meshtastic/device-ui/tree/master/maps
 MapDL Script: https://gist.github.com/droberin/b333a216d860361e329e74f59f4af4ba
 MOBAC: https://mobac.sourceforge.io
-Wind & Wireless Guide: https://windandwireless.com/pages/techlab/meshtasticmaps
 
 CLI Python
 # Instalar CLI

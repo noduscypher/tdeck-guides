@@ -417,17 +417,15 @@ T-Deck Plus にオフラインマップを追加すると、メッシュネッ�
 **MapDL Python スクリプト:**
 
 ```bash
-# スクリプトをダウンロード
-wget https://gist.githubusercontent.com/droberin/b333a216d860361e329e74f59f4af4ba/raw/MapDL.py
-
-# ポルトガル用の座標を編集
-# lat: 37〜42
-# lon: -9.5〜-6
-# zoom: 8〜14
-
-python3 MapDL.py
-
-# 出力を /maps/portugal/ にコピー
+git clone https://gist.github.com/droberin/b333a216d860361e329e74f59f4af4ba.git mapas
+cd mapas
+pip install -r requirements.txt
+# thunderforest.com で無料の API キーを取得
+export API_KEY=YOUR_KEY
+# config.yaml で Portugal ゾーンを有効にする（# を外す）
+# 巨大な Europe ゾーンは削除する
+python3 main.py
+# 出力を SD カード直下の map フォルダーにコピー
 ```
 
 **MOBAC（Mobile Atlas Creator）:**
@@ -634,7 +632,6 @@ meshtastic --set bluetooth.enabled true
 - **MUI Maps GitHub:** <https://github.com/meshtastic/device-ui/tree/master/maps>
 - **MapDL Script:** <https://gist.github.com/droberin/b333a216d860361e329e74f59f4af4ba>
 - **MOBAC:** <https://mobac.sourceforge.io>
-- **Wind & Wireless Guide:** <https://windandwireless.com/pages/techlab/meshtasticmaps>
 
 ### Python CLI
 

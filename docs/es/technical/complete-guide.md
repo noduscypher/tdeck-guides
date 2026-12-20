@@ -410,17 +410,15 @@ Para usar el pack específico de Portugal:
 **Script Python MapDL:**
 
 ```bash
-# Descarga el script
-wget https://gist.githubusercontent.com/droberin/b333a216d860361e329e74f59f4af4ba/raw/MapDL.py
-
-# Edita coordenadas para Portugal
-# lat: 37 a 42
-# lon: -9.5 a -6
-# zoom: 8-14
-
-python3 MapDL.py
-
-# Copia el output a /maps/portugal/
+git clone https://gist.github.com/droberin/b333a216d860361e329e74f59f4af4ba.git mapas
+cd mapas
+pip install -r requirements.txt
+# clave gratuita en thunderforest.com
+export API_KEY=TU_CLAVE
+# en config.yaml, activa la zona Portugal (quita los #)
+# y borra la zona Europe, que es enorme
+python3 main.py
+# copia el resultado a la carpeta map en la raíz de la tarjeta SD
 ```
 
 **MOBAC (Mobile Atlas Creator):**
@@ -627,7 +625,6 @@ Ver la sección [Troubleshooting de Mapas](#troubleshooting-de-mapas) en [Mapas 
 - **MUI Maps GitHub:** <https://github.com/meshtastic/device-ui/tree/master/maps>
 - **MapDL Script:** <https://gist.github.com/droberin/b333a216d860361e329e74f59f4af4ba>
 - **MOBAC:** <https://mobac.sourceforge.io>
-- **Wind & Wireless Guide:** <https://windandwireless.com/pages/techlab/meshtasticmaps>
 
 ### CLI Python
 
