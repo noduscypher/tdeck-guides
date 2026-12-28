@@ -606,7 +606,7 @@ meshtastic --set bluetooth.enabled true
 3. **Screen timeout:** 画面が消えるようにタイムアウトを有効化する。
 4. **Role:** 移動する場合は CLIENT（ROUTER ではなく）に設定する。
 
-> 詳細は [battery-energy-guide.md](battery-energy-guide.md) を参照。
+> 詳細は [battery-energy-guide.md](../../en/technical/battery-energy-guide.md) を参照。
 
 ---
 

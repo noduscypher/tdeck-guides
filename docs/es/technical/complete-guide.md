@@ -599,7 +599,7 @@ Ver la sección [Troubleshooting de Mapas](#troubleshooting-de-mapas) en [Mapas 
 3. **Screen timeout:** activa el timeout para que la pantalla se apague.
 4. **Role:** define como CLIENT (no ROUTER) si es móvil.
 
-> Para detalles completos, ver [battery-energy-guide.md](battery-energy-guide.md).
+> Para detalles completos, ver [battery-energy-guide.md](../../en/technical/battery-energy-guide.md).
 
 ---
 
